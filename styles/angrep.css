@@ -1,0 +1,41 @@
+main {
+    grid-template-columns: 1fr 1fr;
+    gap: 3vh;
+}
+
+#innledning, #problemstilling {
+    grid-column: span 2;
+    width: 100%;
+}
+
+.inndeling {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding: 2vw;
+    background-color: rgba(33, 33, 33, 0.5);
+}
+
+img {
+    width: 100%;
+    opacity: 0.5;
+}
+
+#oversikt {
+    grid-row: span 2;
+}
+
+#hastighet, #oppsummering {
+    grid-column: span 2;
+}
+
+@media (max-width: 850px) {
+    .inndeling {
+        grid-column: span 2;
+    }
+}
