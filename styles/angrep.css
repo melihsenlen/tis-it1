@@ -30,8 +30,42 @@ img {
     grid-row: span 2;
 }
 
-#hastighet, #oppsummering {
+#svindel, #nettangrep, #drøfting, #tips {
     grid-column: span 2;
+}
+
+.inndeling a{
+    text-decoration: none;
+    font-style: italic;
+    color: rgb(138, 97, 193);
+    transition: 0.2s;
+}
+
+.inndeling a:hover {
+    text-shadow: 0 0 5px rgb(138, 97, 193);
+}
+
+.inndeling a:active {
+    color: white;
+    text-shadow: 0 0 5px white;
+}
+
+.understrek {
+    text-decoration: underline;
+}
+
+.spørsmål {
+    font-weight: italic;
+    text-decoration: underline;
+}
+
+.inndeling1 {
+    grid-row: span 1;
+}
+
+.overskriftsbilde {
+    width: 35%;
+    opacity: 0.5;
 }
 
 @media (max-width: 850px) {
