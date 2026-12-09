@@ -10,6 +10,12 @@ Oppgavefordeling:
 - Olav: «I hvilken grad gjør AI svindel og nettangrep farligere for vanlige brukere?»
 - Melih: «Kan AI-basert sikkerhet veie opp for de nye truslene?»
 
+## Planlegging
+#### Struktur
+![struktur](plan/structure.svg)
+#### Wireframe
+![wireframe](plan/wireframe.svg)
+
 ## Kompetansemål
 - drøfte dagsaktuelle temaer knyttet til hvordan informasjonsteknologi påvirker individet og samfunnet.
 - drøfte problemstillinger knyttet til innhenting, bruk og misbruk av data.
