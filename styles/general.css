@@ -33,8 +33,9 @@ nav {
     left: 0;
     width: 100%;
     padding: 3vh;
-    background-color: rgba(1, 1, 1, 0.9);
+    background-color: rgba(0, 0, 0, 0.75);
     box-shadow: 0 0 20px rgba(138, 97, 193, 0.9);
+    backdrop-filter: blur(5px);
 }
 
 nav ol {
@@ -173,5 +174,17 @@ ul {
 
     #menu ol {
         height: 40vh;
+    }
+}
+
+@media (min-width: 1400px) {
+    body {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 1700px) {
+    body {
+        font-size: 4rem;
     }
 }
