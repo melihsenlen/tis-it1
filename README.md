@@ -46,3 +46,19 @@ Oppgavefordeling:
 - Uutilsynet. _WCAG-standarden_. Hentet 23 november 2026 fra: <https://www.uutilsynet.no/wcag-standarden/wcag-standarden/86?f%5B0%5D=t1%3A207>
 - @inrecordhq. (2026, 22. november). _The Dark Reality of «GTA 6 on PC» Right Now_ \[Video\]. YouTube. <https://www.youtube.com/watch?v=lmNwFbZPsuA>
 - @theAIsearch. (2026, 6. Oktober). _AI is reverse engineering everything_. \[Video\]. YouTube. <https://www.youtube.com/watch?v=h5zkzon0gM4>
+- Finanstilsynet. (2026, 12. Juni). Svindelstatistikk andre halvår 2025.https://www.finanstilsynet.no/publikasjoner-og-analyser/svindel-og-svindelstatistikk/2025/h2/svindelstatistikk-andre-halvar-2025/
+- Hals, C. (2026, 3. Oktober). Hacking: Amatører blir bedre. Forskning.no. https://www.forskning.no/digitalisering-forsvaret-kunstig-intelligens/hacking-amatorene-blir-bedre/2712057
+- Nasjonal kommunikasjonsmyndighet. (2026, 18. Februar). Nesten 1 av 5 nordmenn har blitt svindlet. https://nkom.no/aktuelt/nesten-1-av-5-nordmenn-har-blitt-svindlet
+- Aftenposten. (2026, 27. Januar). En av fem nordmenn er blitt svindlet, ifølge ny undersøkelse. https://www.aftenposten.no/norge/i/k030GQ/en-av-fem-nordmenn-er-blitt-svindlet-ifoelge-ny-undersoekelse
+- Nordea. (2023, 3. Mai). Hvordan unngå at virksomheten rammes av svindel? https://www.nordea.com/no/nyheter/hvordan-unnga-at-virksomheten-rammes-av-svindel
+- Politiet. (2026, Mai). Nyhetsbrev fra næringslivskontakten. Nordlands politidistrikt. https://www.politiet.no/globalassets/lokale-blokker/nordland/nyhetsbrev-naringslivskontakten-mai-2026.pdf
+- Norges bank. (2026, 7. Juli). Det europeiske systemrisikorådet (ESRB) advarer mot avanerte KI-modeller. https://www.norges-bank.no/aktuelt/nyheter/Nyhetsmeldinger/2026/esrb-advarer/
+- Batalden, T. M. (2026, 7. September). Ekspert venter nye dataangrep rundt kong Haralds gravferd. Dagsavisen. https://www.dagsavisen.no/nyheter/ekspert-venter-nye-dataangrep-rundt-kong-haralds-gravferd/10518314
+- Wikipedia. Tjenestenektangrep. Hentet 6. Desember 2026 fra: https://no.wikipedia.org/wiki/Tjenestenektangrep
+- Nätt, T. H., Bartnes, M. (2026, 12. Oktober) Tjenestenekt. Store norske leksikon. https://snl.no/tjenestenekt
+- Microsoft. (2025, 21. Oktober). Utpressing og løsepengevirus driver over halvparten av dataangrepene. https://news.microsoft.com/europe/2025/10/21/utpressing-og-losepengevirus-driver-over-halvparten-av-dataangrepene/
+- Yoachimik, O., Pacheco, J. (2025, 3. Desember). Cloudfare's 2025 Q3 DDoS threat report - including Aisuru, the apex of botnets. Cloudfare. https://blog.cloudflare.com/ddos-threat-report-2025-q3/?_gl=1*9cu43o*_gcl_au*MTQyNDAzNzA2OC4xNzk2NjQ1NTE3*_ga*YmE0ZGExYTktZjQ5Ny00YjQxLWEwZmUtM2U4MDc5YzliMDAw
+- Nasjonal kommunikasjonsmyndighet. (2025, 29. Oktober). Beskytt deg mot svindel. https://nkom.no/svindel/beskytt-deg
+- Nasjonal sikkerhetsmyndighet. (2026, 4. Desember). NSM anbefaler en rask overgang til kvantesikker kryptografi. https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi?utm_source=sdrn%3Avg%3Aarticle%3AaGPqqM
+- Nasjonal sikkerhetsmyndighet. (2026, 27. Oktober). NSM hever det nasjonale cyberrisikonivået til HØYT. https://nsm.no/aktuelt/nsm-hever-det-nasjonale-cyberrisikonivaet-til-hoyt
+- Nasjonal sikkerhetsmyndighet. (2026, 4. August). Tjenestenektangrep er forstyrrende, ikke farlig. https://nsm.no/aktuelt/tjenestenektangrep-er-forstyrrende-ikke-farlig?utm_source=sdrn%3Avg%3Aarticle%3Ay5KjWe
