@@ -12,10 +12,10 @@ Oppgavefordeling:
 
 ## Planlegging
 #### Struktur
-<img src="plan/structure.svg" width="256">
+<img src="plan/structure.svg" width="350">
 
 #### Wireframe
-<img src="plan/wireframe.svg" width="256">
+<img src="plan/wireframe.svg" width="350">
 
 ## Kompetansemål
 - drøfte dagsaktuelle temaer knyttet til hvordan informasjonsteknologi påvirker individet og samfunnet.
