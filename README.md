@@ -11,10 +11,10 @@ Oppgavefordeling:
 - Melih: «Kan AI-basert sikkerhet veie opp for de nye truslene?»
 
 ## Planlegging
-#### Struktur
+### Struktur
 <img src="plan/structure.svg" width="350">
 
-#### Wireframe
+### Wireframe
 <img src="plan/wireframe.svg" width="350">
 
 ## Kompetansemål
